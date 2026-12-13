@@ -122,10 +122,3 @@ WAPE tidak terdefinisi untuk seri yang total volume aktualnya nol pada periode u
 ├── PROPOSAL_PENELITIAN.pdf   # Proposal penelitian (Bab I - Bab III dan daftar pustaka)
 └── README.md                 # Ringkasan proposal, dataset, gap, dan metodologi
 ```
-
-## Catatan Sebelum Pengumpulan
-
-- Ganti placeholder nama, NPM/NIM, program studi, dan mata kuliah pada proposal PDF.
-- Pastikan format proposal sesuai pedoman kampus.
-- Verifikasi dan perluas tinjauan literatur serta research gap.
-- Jangan mencantumkan hasil akurasi, signifikansi, atau klaim keunggulan interval sebelum eksperimen dijalankan.
