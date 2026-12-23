@@ -1,0 +1,13 @@
+Kolom,Tipe Data,Missing Values,Jumlah Nilai Unik
+Source Port,int64,0,22724
+Destination Port,int64,0,3273
+NAT Source Port,int64,0,29152
+NAT Destination Port,int64,0,2533
+Action,object,0,4
+Bytes,int64,0,10724
+Bytes Sent,int64,0,6683
+Bytes Received,int64,0,8814
+Packets,int64,0,1116
+Elapsed Time (sec),int64,0,915
+pkts_sent,int64,0,749
+pkts_received,int64,0,922
